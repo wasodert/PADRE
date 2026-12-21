@@ -1,0 +1,9 @@
+{
+  "schema_version": "padre.benchmark.v1",
+  "root_seed": 20261221,
+  "scenarios": [
+    {"name": "normal", "n_calibration": 128, "windows": 12, "repeats": 4, "sessions": 3},
+    {"name": "correlated", "n_calibration": 128, "windows": 12, "repeats": 4, "sessions": 3, "correlation": 0.85},
+    {"name": "sensor_impulses", "n_calibration": 128, "windows": 12, "repeats": 4, "sessions": 3, "outlier_probability": 0.15, "outlier_amplitude": 12.0}
+  ]
+}

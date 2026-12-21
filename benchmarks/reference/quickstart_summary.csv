@@ -1,0 +1,13 @@
+scenario,method,windows,successful,coverage,normalized_rmse
+correlated,conservative,36,36,1.0,0.33478499061536215
+correlated,gls,36,36,1.0,0.33478499061536215
+correlated,huber,36,36,1.0,0.38135058804553423
+correlated,wls,36,36,1.0,0.3756927825882938
+normal,conservative,36,36,1.0,0.3004789104606974
+normal,gls,36,36,1.0,0.3076291587133987
+normal,huber,36,36,1.0,0.3132420279361152
+normal,wls,36,36,1.0,0.3004789104606974
+sensor_impulses,conservative,36,36,1.0,0.3227760182293152
+sensor_impulses,gls,36,36,1.0,0.3261043690565701
+sensor_impulses,huber,36,36,1.0,0.3129353730553226
+sensor_impulses,wls,36,36,1.0,0.3155937762358036
