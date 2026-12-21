@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the software release used and the applicable research paper when available."
+title: "PADRE: Process-Adaptive Data Reconciliation Engine"
+type: software
+version: 0.1.0
+authors:
+  - name: "PADRE contributors"
+repository-code: "https://github.com/wasodert/PADRE"
+license: Apache-2.0
