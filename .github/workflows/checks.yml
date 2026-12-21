@@ -5,6 +5,9 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    env:
+      # PADRE was created as a SHA-256 Git repository.
+      GIT_DEFAULT_HASH: sha256
     strategy:
       matrix:
         python: ['3.11', '3.12']
